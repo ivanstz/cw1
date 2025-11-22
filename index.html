@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Nexus | Интелигентни Решения за Вашия Бизнес</title>
+    <meta name="description"
+        content="Професионални AI услуги и автоматизация за бизнеса. Увеличете ефективността и иновациите с нашите решения.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">AI <span class="highlight">Nexus</span></a>
+            <div class="nav-links">
+                <a href="#services" data-i18n="nav_services">Услуги</a>
+                <a href="#process" data-i18n="nav_process">Процес</a>
+                <a href="#about" data-i18n="nav_about">За Нас</a>
+                <button id="lang-toggle" class="btn-lang">EN</button>
+                <a href="#contact" class="btn btn-primary" data-i18n="nav_contact">Свържете се с нас</a>
+            </div>
+            <div class="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 class="animate-up"><span data-i18n="hero_title_1">Бъдещето на вашия бизнес е</span> <span
+                        class="gradient-text" data-i18n="hero_title_highlight">Интелигентно</span></h1>
+                <p class="animate-up delay-1" data-i18n="hero_subtitle">Ние интегрираме изкуствен интелект и
+                    автоматизации, за да спестим време, намалим разходите и увеличим печалбата ви.</p>
+                <div class="hero-buttons animate-up delay-2">
+                    <a href="#contact" class="btn btn-primary glow" data-i18n="hero_btn_primary">Започнете
+                        Трансформацията</a>
+                    <a href="#services" class="btn btn-secondary" data-i18n="hero_btn_secondary">Научете Повече</a>
+                </div>
+            </div>
+            <div class="hero-visual animate-fade delay-1">
+                <!-- Abstract AI visualization placeholder -->
+                <div class="ai-orb"></div>
+                <div class="floating-card card-1">
+                    <i class="fas fa-robot"></i>
+                    <span data-i18n="float_card_1">Автоматизация</span>
+                </div>
+                <div class="floating-card card-2">
+                    <i class="fas fa-chart-line"></i>
+                    <span data-i18n="float_card_2">+300% Ефективност</span>
+                </div>
+            </div>
+        </div>
+        <div class="background-glow"></div>
+    </header>
+
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2><span data-i18n="features_title_1">Защо да изберете</span> <span class="highlight"
+                        data-i18n="features_title_highlight">AI Решения</span>?</h2>
+                <p data-i18n="features_subtitle">Технологиите не са просто инструмент, те са вашият нов конкурентен
+                    предимство.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="icon-box">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 data-i18n="feature_1_title">Спестете Време</h3>
+                    <p data-i18n="feature_1_desc">Автоматизирайте рутинните задачи и освободете екипа си за
+                        стратегическа работа.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-box">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 data-i18n="feature_2_title">Умни Решения</h3>
+                    <p data-i18n="feature_2_desc">Използвайте силата на данните за по-добри и бързи бизнес решения.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-box">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3 data-i18n="feature_3_title">Мащабируемост</h3>
+                    <p data-i18n="feature_3_desc">Растете без ограничения с процеси, които работят 24/7 без умора.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2><span data-i18n="services_title_1">Нашите</span> <span class="highlight"
+                        data-i18n="services_title_highlight">Услуги</span></h2>
+                <p data-i18n="services_subtitle">Комплексни решения, съобразени с вашите нужди.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-content">
+                        <i class="fas fa-comments"></i>
+                        <h3 data-i18n="service_1_title">AI Чатботове & Асистенти</h3>
+                        <p data-i18n="service_1_desc">Интелигентни асистенти за обслужване на клиенти, които работят
+                            денонощно и говорят на всеки език.</p>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check"></i> <span data-i18n="service_1_list_1">24/7 Поддръжка</span>
+                            </li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="service_1_list_2">Интеграция със
+                                    CRM</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="service_1_list_3">Персонализирани
+                                    отговори</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-content">
+                        <i class="fas fa-cogs"></i>
+                        <h3 data-i18n="service_2_title">Бизнес Автоматизации</h3>
+                        <p data-i18n="service_2_desc">Свързване на вашите приложения и автоматизиране на работните
+                            потоци (Make, Zapier, Custom Scripts).</p>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check"></i> <span data-i18n="service_2_list_1">Email Маркетинг</span>
+                            </li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="service_2_list_2">Обработка на
+                                    поръчки</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="service_2_list_3">Генериране на
+                                    лийдове</span></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-content">
+                        <i class="fas fa-search-dollar"></i>
+                        <h3 data-i18n="service_3_title">Анализ на Данни с AI</h3>
+                        <p data-i18n="service_3_desc">Превърнете суровите данни в ценни инсайти и прогнози за развитието
+                            на пазара.</p>
+                        <ul class="service-list">
+                            <li><i class="fas fa-check"></i> <span data-i18n="service_3_list_1">Прогнозиране на
+                                    продажби</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="service_3_list_2">Сегментация на
+                                    клиенти</span></li>
+                            <li><i class="fas fa-check"></i> <span data-i18n="service_3_list_3">Оптимизация на
+                                    разходи</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="process">
+        <div class="container">
+            <div class="section-header">
+                <h2><span data-i18n="process_title_1">Как</span> <span class="highlight"
+                        data-i18n="process_title_highlight">Работим</span></h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-number">01</div>
+                    <div class="timeline-content">
+                        <h3 data-i18n="process_1_title">Анализ & Консултация</h3>
+                        <p data-i18n="process_1_desc">Разбираме вашите нужди и идентифицираме възможностите за
+                            автоматизация.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-number">02</div>
+                    <div class="timeline-content">
+                        <h3 data-i18n="process_2_title">Стратегия & Разработка</h3>
+                        <p data-i18n="process_2_desc">Създаваме персонализиран план и разработваме необходимите AI
+                            инструменти.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-number">03</div>
+                    <div class="timeline-content">
+                        <h3 data-i18n="process_3_title">Внедряване & Обучение</h3>
+                        <p data-i18n="process_3_desc">Интегрираме решенията и обучаваме екипа ви как да ги използва
+                            ефективно.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-number">04</div>
+                    <div class="timeline-content">
+                        <h3 data-i18n="process_4_title">Поддръжка & Оптимизация</h3>
+                        <p data-i18n="process_4_desc">Следим резултатите и надграждаме системите за максимална
+                            ефективност.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="cta">
+        <div class="container cta-container">
+            <div class="cta-content">
+                <h2><span data-i18n="contact_title_1">Готови ли сте за</span> <span class="gradient-text"
+                        data-i18n="contact_title_highlight">Бъдещето</span>?</h2>
+                <p data-i18n="contact_subtitle">Заявете безплатна консултация и разберете как AI може да промени вашия
+                    бизнес още днес.</p>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Вашето Име" data-i18n-placeholder="form_name_placeholder"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Имейл Адрес" data-i18n-placeholder="form_email_placeholder"
+                            required>
+                    </div>
+                    <div class="form-group">
+                        <select>
+                            <option value="" disabled selected data-i18n="form_select_default">Изберете Услуга</option>
+                            <option value="consulting" data-i18n="form_select_consulting">AI Консултация</option>
+                            <option value="automation" data-i18n="form_select_automation">Автоматизация</option>
+                            <option value="chatbot" data-i18n="form_select_chatbot">Чатбот</option>
+                            <option value="other" data-i18n="form_select_other">Друго</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary glow" data-i18n="form_submit">Изпрати
+                        Запитване</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">AI <span class="highlight">Nexus</span></a>
+                <p data-i18n="footer_desc">Иновативни решения за модерния бизнес.</p>
+            </div>
+            <div class="footer-links">
+                <h4 data-i18n="footer_links_title">Връзки</h4>
+                <a href="#services" data-i18n="nav_services">Услуги</a>
+                <a href="#process" data-i18n="nav_process">Процес</a>
+                <a href="#about" data-i18n="nav_about">За Нас</a>
+            </div>
+            <div class="footer-contact">
+                <h4 data-i18n="footer_contact_title">Контакти</h4>
+                <p><i class="fas fa-envelope"></i> hello@ainexus.bg</p>
+                <p><i class="fas fa-phone"></i> +359 888 123 456</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 AI Nexus. <span data-i18n="footer_rights">Всички права запазени.</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
